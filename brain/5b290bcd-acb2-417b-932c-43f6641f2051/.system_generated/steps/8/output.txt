@@ -1,0 +1,40 @@
+Command exited with code 1.
+
+Command output:
+Get-ChildItem : Access is denied
+At line:1 char:208
++ ... } catch {}; Get-ChildItem C:\Python -Recurse -Depth 2 -Filter "*.exe" ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-ChildItem], UnauthorizedAccessException
+    + FullyQualifiedErrorId : System.UnauthorizedAccessException,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+The command could not be loaded, possibly because:
+  * You intended to execute a .NET application:
+      The application '--version' does not exist.
+  * You intended to execute a .NET SDK command:
+      No .NET SDKs were found.
+
+Download a .NET SDK:
+https://aka.ms/dotnet/download
+
+Learn about SDK resolution:
+https://aka.ms/dotnet/sdk-not-found
+FullName                                                                    
+--------                                                                    
+C:\Users\RAJESH\AppData\Local\Programs\antigravity\Antigravity.exe          
+C:\Users\RAJESH\AppData\Local\Programs\antigravity\Uninstall Antigravity.exe
+C:\Users\RAJESH\AppData\Local\Programs\antigravity\resources\elevate.exe    
+C:\Users\RAJESH\AppData\Local\Programs\Microsoft VS Code\Code.exe           
+C:\Users\RAJESH\AppData\Local\Programs\Microsoft VS Code\unins000.exe       
+C:\Users\RAJESH\AppData\Local\Programs\Microsoft VS Code\bin\code-tunnel.exe
+& : The term 'C:\Python\python.exe' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:457
++ ... lyContinue | Select-Object FullName; & "C:\Python\python.exe" --versi ...
++                                            ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Python\python.exe:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+

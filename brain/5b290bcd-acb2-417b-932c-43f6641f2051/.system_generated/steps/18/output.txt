@@ -1,0 +1,168 @@
+Command exited with code 1.
+
+Command output:
+
+
+    Directory: C:\Users\RAJESH\.gemini\antigravity\bin
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----        10-12-2026     11:21            109 agentapi.bat                                                         
+
+Name : 28017CharlesMilette.TranslucentTB_v826wp6bftszj
+
+
+Name : AdvancedMicroDevicesInc-2.AMDRadeonSoftware_0a9344xs7nr4m
+
+
+Name : B9ECED6F.ArmouryCrate_qmba6cd70vzyy
+
+
+Name : B9ECED6F.ASUSPCAssistant_qmba6cd70vzyy
+
+
+Name : B9ECED6F.Glidex_qmba6cd70vzyy
+
+
+Name : Backup
+
+
+Name : Microsoft.DesktopAppInstaller_8wekyb3d8bbwe
+
+
+Name : Microsoft.GamingApp_8wekyb3d8bbwe
+
+
+Name : Microsoft.GetHelp_8wekyb3d8bbwe
+
+
+Name : Microsoft.OutlookForWindows_8wekyb3d8bbwe
+
+
+Name : Microsoft.Paint_8wekyb3d8bbwe
+
+
+Name : Microsoft.ScreenSketch_8wekyb3d8bbwe
+
+
+Name : Microsoft.WindowsNotepad_8wekyb3d8bbwe
+
+
+Name : Microsoft.WindowsStore_8wekyb3d8bbwe
+
+
+Name : Microsoft.WindowsTerminal_8wekyb3d8bbwe
+
+
+Name : Microsoft.XboxGamingOverlay_8wekyb3d8bbwe
+
+
+Name : MicrosoftWindows.Client.CBS_cw5n1h2txyewy
+
+
+Name : MicrosoftWindows.Client.Core_cw5n1h2txyewy
+
+
+Name : MSTeams_8wekyb3d8bbwe
+
+
+Name : ActionsMcpHost.exe
+
+
+Name : ArmouryCrate.exe
+
+
+Name : B9ECED6F.ASUSPCAssistant.AsusKeyboardHost.exe
+
+
+Name : B9ECED6F.ASUSPCAssistant.AsusMyASUSNotification.exe
+
+
+Name : B9ECED6F.ASUSPCAssistant.LiveUpdateToastEXE.exe
+
+
+Name : B9ECED6F.Glidex.exe
+
+
+Name : GameBarElevatedFT_Alias.exe
+
+
+Name : GetHelp.exe
+
+
+Name : launcherrsxruntimeuwp.exe
+
+
+Name : microsoftstore.exe
+
+
+Name : MicrosoftWindows.DesktopStickerEditorCentennial.exe
+
+
+Name : ms-teams.exe
+
+
+Name : ms-teamsupdate.exe
+
+
+Name : ms-teams_ac.exe
+
+
+Name : ms-teams_autostarter.exe
+
+
+Name : mspaint.exe
+
+
+Name : notepad.exe
+
+
+Name : olk.exe
+
+
+Name : pbrush.exe
+
+
+Name : python.exe
+
+
+Name : python3.exe
+
+
+Name : ShellMcpServers.Packaging.exe
+
+
+Name : SnippingTool.exe
+
+
+Name : store.exe
+
+
+Name : ttb.exe
+
+
+Name : WindowsPackageManagerServer.exe
+
+
+Name : winget.exe
+
+
+Name : wt.exe
+
+
+Name : XboxPcAppAdminServer.exe
+
+
+Name : XboxPcAppCE.exe
+
+C:\Users\RAJESH\AppData\Local\Microsoft\WindowsApps\python.exe
+where.exe : INFO: Could not find files for the given pattern(s).
+At line:1 char:438
++ ... inue | Select-Object Name; where.exe python 2>&1; where.exe node 2>&1
++                                                       ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INFO: Could not...ven pattern(s).:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+

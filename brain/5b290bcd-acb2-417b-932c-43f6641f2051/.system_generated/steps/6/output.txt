@@ -1,0 +1,51 @@
+Command exited with code 0.
+
+Command output:
+
+Name                 
+----                 
+ASUS                 
+Common Files         
+dotnet               
+Git                  
+Google               
+Internet Explorer    
+McAfee               
+Microsoft Office     
+Microsoft Office 15  
+Microsoft OneDrive   
+ModifiableWindowsApps
+NVIDIA Corporation   
+SafeExamBrowser      
+TopinSecureBrowser   
+Windows Defender     
+Windows Mail         
+Windows Media Player 
+Windows NT           
+Windows Photo Viewer 
+WindowsPowerShell    
+.arduinoIDE          
+.copilot             
+.gemini              
+.idlerc              
+.vscode              
+.vscode-shared       
+Contacts             
+CrossDevice          
+Desktop              
+Documents            
+Downloads            
+Favorites            
+github-for-repository
+Links                
+Music                
+OneDrive             
+Pictures             
+Rajesh               
+Saved Games          
+Searches             
+Videos               
+.gitconfig           
+.lesshst             
+
+

@@ -1,0 +1,29 @@
+Command exited with code 0.
+
+Command output:
+Program 'python.exe' failed to run: The file cannot be accessed by the systemAt line:1 char:208
++ ... OutputEncoding = $OutputEncoding } catch {}; python --version; node - ...
++                                                  ~~~~~~~~~~~~~~~~.
+At line:1 char:208
++ ... OutputEncoding = $OutputEncoding } catch {}; python --version; node - ...
++                                                  ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ResourceUnavailable: (:) [], ApplicationFailedException
+    + FullyQualifiedErrorId : NativeCommandFailed
+ 
+node : The term 'node' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:226
++ ... Encoding = $OutputEncoding } catch {}; python --version; node --versi ...
++                                                              ~~~~
+    + CategoryInfo          : ObjectNotFound: (node:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+npm : The term 'npm' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:242
++ ... putEncoding } catch {}; python --version; node --version; npm --versi ...
++                                                               ~~~
+    + CategoryInfo          : ObjectNotFound: (npm:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+git version 2.56.1.windows.1

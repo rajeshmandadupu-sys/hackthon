@@ -1,0 +1,9 @@
+Command exited with code 1.
+
+Command output:
+
+FullName                                                                                   
+--------                                                                                   
+C:\Users\RAJESH\AppData\Local\Programs\antigravity\resources\app.asar.unpacked\node_modules
+
+

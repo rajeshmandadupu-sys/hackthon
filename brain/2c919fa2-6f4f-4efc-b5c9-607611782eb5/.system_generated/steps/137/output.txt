@@ -1,0 +1,1 @@
+Made 1 replacement in C:\Users\RAJESH\.gemini\antigravity\scratch\rescue-ai\frontend\src\components\Layout.tsx starting at line 63 (+1/-1 lines).

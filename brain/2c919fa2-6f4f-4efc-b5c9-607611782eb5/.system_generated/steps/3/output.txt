@@ -1,0 +1,42 @@
+Command exited with code 1.
+
+Command output:
+
+Path                                              
+----                                              
+C:\Users\RAJESH\AppData\Local\Programs\antigravity
+Program 'python.exe' failed to run: The file cannot be accessed by the systemAt line:1 char:348
++ ... Users\RAJESH\.gemini\antigravity\scratch" }; python --version; node - ...
++                                                  ~~~~~~~~~~~~~~~~.
+At line:1 char:348
++ ... Users\RAJESH\.gemini\antigravity\scratch" }; python --version; node - ...
++                                                  ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ResourceUnavailable: (:) [], ApplicationFailedException
+    + FullyQualifiedErrorId : NativeCommandFailed
+ 
+node : The term 'node' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:366
++ ... RAJESH\.gemini\antigravity\scratch" }; python --version; node --versi ...
++                                                              ~~~~
+    + CategoryInfo          : ObjectNotFound: (node:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+npm : The term 'npm' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:382
++ ... antigravity\scratch" }; python --version; node --version; npm --versi ...
++                                                               ~~~
+    + CategoryInfo          : ObjectNotFound: (npm:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+docker : The term 'docker' is not recognized as the name of a cmdlet, function, script file, or operable program. 
+Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:397
++ ... h" }; python --version; node --version; npm --version; docker --versi ...
++                                                            ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (docker:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+

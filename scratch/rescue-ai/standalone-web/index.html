@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RescueAI – Autonomous Emergency Response &amp; Supply Chain Logistics Swarm</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- LOGIN SCREEN -->
+  <section id="login-screen" class="login-screen">
+    <div class="login-card glass-card">
+      <div class="login-brand">
+        <div class="brand-badge">🛡️</div>
+        <h1>Rescue<span>AI</span></h1>
+        <p>Autonomous Emergency Response &amp; Supply Chain Logistics Swarm</p>
+      </div>
+      <form id="login-form" class="form-stack">
+        <div id="login-error" class="alert alert-red hidden"></div>
+        <label class="field">
+          <span>Command Email</span>
+          <input type="email" id="login-email" value="commander@rescueai.org" required />
+        </label>
+        <label class="field">
+          <span>Passphrase</span>
+          <input type="password" id="login-password" value="Commander!2026" required />
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Access Command Center →</button>
+      </form>
+      <div class="demo-roles">
+        <p class="muted-label">DEMO ROLE QUICK-FILL</p>
+        <div class="role-grid">
+          <button type="button" class="role-btn" data-email="admin@rescueai.org" data-pass="RescueAdmin!2026">
+            <strong>Admin</strong><span>admin@rescueai.org</span>
+          </button>
+          <button type="button" class="role-btn" data-email="commander@rescueai.org" data-pass="Commander!2026">
+            <strong>Commander</strong><span>commander@rescueai.org</span>
+          </button>
+          <button type="button" class="role-btn" data-email="logistics@rescueai.org" data-pass="Logistics!2026">
+            <strong>Logistics</strong><span>logistics@rescueai.org</span>
+          </button>
+          <button type="button" class="role-btn" data-email="viewer@rescueai.org" data-pass="Viewer!2026">
+            <strong>Viewer</strong><span>viewer@rescueai.org</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN APP SHELL -->
+  <div id="app-shell" class="app-shell hidden">
+    <div id="mobile-backdrop" class="mobile-backdrop hidden"></div>
+
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand-row">
+          <div class="brand-badge small">🛡️</div>
+          <div>
+            <div class="brand-title">Rescue<span>AI</span></div>
+            <div class="brand-sub">LOGISTICS SWARM</div>
+          </div>
+        </div>
+        <button id="close-sidebar" class="icon-btn mobile-only" aria-label="Close menu">✕</button>
+      </div>
+
+      <nav id="nav-menu" class="nav-menu">
+        <button class="nav-item active" data-page="dashboard">📊 Overview Dashboard</button>
+        <button class="nav-item" data-page="emergencies">🚨 Emergency Monitoring</button>
+        <button class="nav-item" data-page="map">🗺️ Live Emergency Map</button>
+        <button class="nav-item" data-page="ai-command">🤖 AI Command Center</button>
+        <button class="nav-item" data-page="inventory">📦 Supply Inventory</button>
+        <button class="nav-item" data-page="requests">📋 Emergency Requests</button>
+        <button class="nav-item" data-page="vehicles">🚚 Vehicle Management</button>
+        <button class="nav-item" data-page="routes">🛣️ Route Optimization</button>
+        <button class="nav-item" data-page="analytics">📈 Reports &amp; Analytics</button>
+        <button class="nav-item" data-page="users">👥 User Management</button>
+        <button class="nav-item" data-page="settings">⚙️ Settings</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="user-pill">
+          <div>
+            <div id="user-name" class="user-name">Operator</div>
+            <div id="user-role" class="user-role">COMMANDER</div>
+          </div>
+          <button id="logout-btn" class="icon-btn danger" title="Sign out">⏻</button>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="open-sidebar" class="icon-btn mobile-only" aria-label="Open menu">☰</button>
+          <div class="demo-banner">
+            <span class="pulse-dot amber"></span>
+            <span>DEMONSTRATION MODE • SIMULATED TELEMETRY LABELED</span>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <span id="telemetry-feed" class="mono muted-text">Feed: SWARM STANDBY</span>
+          <span class="ws-pill"><span class="pulse-dot green"></span> LIVE ENGINE</span>
+        </div>
+      </header>
+
+      <main id="page-root" class="page-root"></main>
+    </div>
+  </div>
+
+  <!-- MODAL -->
+  <div id="modal-overlay" class="modal-overlay hidden">
+    <div class="modal-box glass-card">
+      <div class="modal-header">
+        <h3 id="modal-title">Action</h3>
+        <button id="modal-close" class="icon-btn" aria-label="Close">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

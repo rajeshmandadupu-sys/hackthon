@@ -1,0 +1,22 @@
+Command exited with code 1.
+
+Command output:
+False
+Program 'winget.exe' failed to run: The file cannot be accessed by the systemAt line:1 char:291
++ ... -ErrorAction SilentlyContinue; winget list --name Python 2>&1; winget ...
++                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.
+At line:1 char:291
++ ... -ErrorAction SilentlyContinue; winget list --name Python 2>&1; winget ...
++                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ResourceUnavailable: (:) [], ApplicationFailedException
+    + FullyQualifiedErrorId : NativeCommandFailed
+ 
+Program 'winget.exe' failed to run: The file cannot be accessed by the systemAt line:1 char:323
++ ... ontinue; winget list --name Python 2>&1; winget list --name Node 2>&1
++                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~.
+At line:1 char:323
++ ... ontinue; winget list --name Python 2>&1; winget list --name Node 2>&1
++                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ResourceUnavailable: (:) [], ApplicationFailedException
+    + FullyQualifiedErrorId : NativeCommandFailed
+ 

@@ -1,0 +1,18 @@
+Command exited with code 1.
+
+Command output:
+C:\Users\RAJESH\AppData\Local\Microsoft\WindowsApps\python.exe
+where.exe : INFO: Could not find files for the given pattern(s).
+At line:1 char:200
++ ...  SilentlyContinue; where.exe python 2>&1; where.exe node 2>&1; where. ...
++                                               ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INFO: Could not...ven pattern(s).:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+where.exe : INFO: Could not find files for the given pattern(s).
+At line:1 char:221
++ ... here.exe python 2>&1; where.exe node 2>&1; where.exe npm 2>&1; Get-Co ...
++                                                ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INFO: Could not...ven pattern(s).:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+
+
+    Directory: C:\Users\RAJESH\AppData\Local\Programs\Python
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----        17-09-2026     11:03                Python313                                                            
+v1.30.320
+
+
